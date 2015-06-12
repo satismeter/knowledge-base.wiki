@@ -1,6 +1,6 @@
 ### Anonymous surveys
 
-Use this feature for websites where you don't know the identity of your users.
+Use this feature for websites where you don't know the identity of your users. Without it enabled we survey only users that have userId assigned.
 
 _We support for anonymous surveys in beta. Write [our support](mailto:support@satismeter.com) to have it enabled on your account - then you can turn this feature on in your targeting settings._
 
@@ -30,4 +30,4 @@ The HTML snippet would look like this:
 `}`
 `});`
 
-Segment users installing SatisMeter via Segment do not need this, Segment automatically assigns an anonymous ID to users so assigning alias ID yourself should not be necessary.
+Segment users installing SatisMeter via Segment do not need this, Segment automatically assigns an [anonymous ID](https://segment.com/docs/libraries/analytics.js/#identify) to users so assigning alias ID yourself should not be necessary.
