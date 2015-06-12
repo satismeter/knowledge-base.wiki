@@ -4,12 +4,14 @@ You can send custom attributes to our API and see it next to each response on ou
 
 Here is a sample of code snippet that sends customer plan:
 
-`satismeter({`
-`token: 'XXXXX',`
-`user: {`
-`id: '123'`
-`},`
-`attributes: {`
-`plan: 'Business'`
-`}`
-`});`
+```javascript
+satismeter({
+token: 'XXXXX',
+user: {
+id: '123'
+},
+attributes: {
+plan: 'Business'
+}
+});
+```
