@@ -10,4 +10,4 @@ How do we differ from our competition:
 
 5. You can ask every user in their own language.
 
-If you are looking for additional features SatisMeter doesn’t have right now, please [let us know](mailto:support@satismeter.com). We might find them useful and implement them.
+_SatisMeter is flexible new startup and we are rapidly evolving. If you are looking for additional features we don’t have right now, please [let us know](mailto:support@satismeter.com). We might find them useful and implement them._
