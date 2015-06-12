@@ -1,6 +1,6 @@
 1. In Zapier "make a Zap!", on the left side set Webhook/ Catch hook, on the right set Slack / Send new message (see the attachment make a zap.png).
 
-2. Zapier generates web hook URL (something like this: https://zapier.com/hooks/catch/b5ot81/ ), go to SatisMeter, copy this into Admin / Integrations / Webhooks and save.
+2. Zapier generates web hook URL (something like this: https://zapier.com/hooks/catch/b5ot81/ ), go to SatisMeter, copy this into Settings / Integrations / Webhooks and save it.
 
 3. In Zapier select you Slack account.
 
