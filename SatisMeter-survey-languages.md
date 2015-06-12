@@ -9,4 +9,4 @@ If you'd like to show survey in different language for each user, you can overri
   `language: 'de'`
 `});`
 
-Segment users can use `user_locale` variable in standard [Java locale format](http://docs.oracle.com/javase/6/docs/api/java/util/Locale.html) (e.g. "en_US", "nl_NL")
+You can use `user_locale` variable in standard [Java locale format](http://docs.oracle.com/javase/6/docs/api/java/util/Locale.html) (e.g. "en_US", "nl_NL").
