@@ -1,4 +1,4 @@
-_We are working on segmentation based on these attributes right now._
+_We are working on segmentation based on attributes right now._
 
 You can send custom attributes to our API and see it next to each response on our dashboard or as an attribute using other services via integration. 
 
