@@ -6,7 +6,7 @@
 
 4. If you don't need to filter triggers, click Continue.
 
-5. Specify, to what Slack channels, whom and how the messages are sent (for a rough example see [a message](https://drive.google.com/open?id=0B-LgSQKrHNBlQjhrTEFOeWZZZGs&authuser=0)slack message.png)
+5. Specify, to what Slack channels, whom and how the messages are sent (for a rough example see [a message](https://drive.google.com/open?id=0B-LgSQKrHNBlQjhrTEFOeWZZZGs&authuser=0))
 
 6. Test it.
 
