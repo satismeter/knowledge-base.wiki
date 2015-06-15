@@ -15,4 +15,4 @@
 
 Done, just test your setting!
 
-One thing you should know, SatisMeter sends two triggers, first when user clicks on the score, second after they send feedback. You can filter the firs one out on the step 4, if you want to react only on verbal feedback
+One thing you should know, SatisMeter sends two triggers, first when user clicks on the score, second after they send feedback. You can filter the first one out on the step 4, if you want to react only on verbal feedback
