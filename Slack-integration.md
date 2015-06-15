@@ -1,4 +1,4 @@
-1. In Zapier "make a Zap!", on the left side set Webhook/ Catch hook, on the right set Slack / Send new message (see the attachment make a zap.png).
+1. In Zapier "make a Zap!", on the left side set Webhook/ Catch hook, on the right set Slack / Send new message (see [this](https://drive.google.com/open?id=0B-LgSQKrHNBld0lQVG1waWN4VlU&authuser=0)).
 
 2. Zapier generates web hook URL (something like this: https://zapier.com/hooks/catch/b5ot81/ ), go to SatisMeter, copy this into Settings / Integrations / Webhooks and save it.
 
