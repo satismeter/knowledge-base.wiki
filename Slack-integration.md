@@ -1,6 +1,6 @@
 1. In Zapier "make a Zap!", on the left side set Webhook/ Catch hook, on the right set Slack / Send new message.
 
-![Create new zap!](https://lh6.googleusercontent.com/AXc5o-LENdCt0QBaCw0rFtb0VlgsKkRZ-1o78f5kMgL1uXzXaJNyB1__R6XQkdY8lUYTZkS14DBzCK4=w1362-h633)
+![Create new zap!](https://cloud.githubusercontent.com/assets/12846380/8159809/917885d4-136a-11e5-9481-d6f3dfbbcb3b.png)
 
 
 2. Zapier generates web hook URL (something like this: https://zapier.com/hooks/catch/b5ot81/ ), go to SatisMeter, copy this into Settings / Integrations / Webhooks and save it.
@@ -11,7 +11,7 @@
 
 5. Specify, to what Slack channels, whom and how the messages are sent
 
-![How messages are sent?](https://lh5.googleusercontent.com/k4b1Hn4HxOOSxkeLxQZgTmBa_XtaTjNijRolMKcNv57ruvOcBX3c-e9voCD3RuTh3tRXjwEtaiKIYTc=w1362-h633)
+![How messages are sent?](https://cloud.githubusercontent.com/assets/12846380/8159839/df82bf74-136a-11e5-9271-693016bcdbf1.png)
 
 Done, just test your setting!
 
