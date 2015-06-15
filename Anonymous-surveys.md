@@ -20,16 +20,4 @@ satismeter({
 </script>
 ```
 
-Other options are using the IP address as user identifier. This way we make sure that we don't repeatedly show survey to user as long as he stays on the same IP address.
-
-The HTML snippet would look like this:
-
-```javascript
-satismeter({
-token: "XXXXX",
-user: {
-id: "88.100.78.186"
-}
-});
-```
 Segment users installing SatisMeter via Segment do not need this, Segment automatically assigns an [anonymous ID](https://segment.com/docs/libraries/analytics.js/#identify) to users so assigning alias ID yourself should not be necessary.
