@@ -6,12 +6,12 @@ Here is a sample of code snippet that sends customer plan:
 
 ```javascript
 satismeter({
-token: 'XXXXX',
-user: {
-id: '123'
-},
-attributes: {
-plan: 'Business'
-}
+  token: 'XXXXX',
+  user: {
+    id: '123'
+  },
+  attributes: {
+    plan: 'Business'
+  }
 });
 ```
