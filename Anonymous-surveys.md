@@ -1,4 +1,4 @@
-### Anonymous surveys
+### Anonymous survey
 
 Use this feature for websites where you don't know the identity of your users. Without it enabled we survey only users that have userId assigned.
 
