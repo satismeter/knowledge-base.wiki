@@ -20,4 +20,5 @@ satismeter({
 </script>
 ```
 
+
 Segment users installing SatisMeter via Segment do not need this, Segment automatically assigns an [anonymous ID](https://segment.com/docs/libraries/analytics.js/#identify) to users so assigning alias ID yourself should not be necessary.
