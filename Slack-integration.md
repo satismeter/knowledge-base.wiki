@@ -1,6 +1,6 @@
 With direct integration we can send verbal feedback of your customers directly into Slack.
 
-![Slack message](https://cloud.githubusercontent.com/assets/12846380/8208128/19bb1366-1506-11e5-99d4-50788ed362bc.png)
+![Slack message](https://cloud.githubusercontent.com/assets/12846380/8208600/c13fd296-1508-11e5-9697-39f858c89e0e.png)
 
 1. To integrate with Slack go to https://api.slack.com/web, copy the token in Authentication section (for first time integrations you need to "Create token" first). If you have more Slack teams, copy the token for the right team.
  
