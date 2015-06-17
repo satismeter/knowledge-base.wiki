@@ -12,4 +12,4 @@ satismeter({
 ```
 
 
-You can use `user_locale` variable in standard [Java locale format](http://docs.oracle.com/javase/6/docs/api/java/util/Locale.html) (e.g. "en_US", "nl_NL").
+You can also use  standard [Java locale format] for `language`.(http://docs.oracle.com/javase/6/docs/api/java/util/Locale.html) (e.g. "en_US", "nl_NL").
