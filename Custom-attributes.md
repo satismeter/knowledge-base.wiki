@@ -13,3 +13,14 @@ satismeter({
   }
 });
 ```
+
+Segment users can add custom attributes as traits like this:
+ 
+```javascript
+analytics.identify('007', {
+ name: 'James Bond',
+ attributes: {
+   licence: 'to kill'
+ }
+});
+```
