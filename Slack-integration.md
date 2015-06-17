@@ -1,4 +1,5 @@
-With direct integration we can send verbal feedback of your customers directly into Slack.
+With direct integration we can send verbal feedback of your customers directly into Slack. 
+You can see your customers name, his response, verbal feedback and his email address at the end of the message.
 
 ![Slack message](https://cloud.githubusercontent.com/assets/12846380/8208600/c13fd296-1508-11e5-9697-39f858c89e0e.png)
 
