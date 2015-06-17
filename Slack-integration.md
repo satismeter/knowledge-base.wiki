@@ -1,18 +1,11 @@
-1. In Zapier "make a Zap!", on the left side set Webhook/ Catch hook, on the right set Slack / Send new message.
+With direct integration we can send verbal feedback of your customers directly into Slack.
 
-![Create new zap!](https://cloud.githubusercontent.com/assets/12846380/8159809/917885d4-136a-11e5-9481-d6f3dfbbcb3b.png)
+![Slack message](https://cloud.githubusercontent.com/assets/12846380/8208128/19bb1366-1506-11e5-99d4-50788ed362bc.png)
 
+1. To integrate with Slack go to https://api.slack.com/web, copy the token in Authentication section (for first time integrations you need to "Create token" first). If you have more Slack teams, copy the token for the right team.
+ 
+2. Paste this token into Slack API key in SatisMeter: Settings /Integrations /Slack.
 
-2. Zapier generates web hook URL (something like this: https://zapier.com/hooks/catch/b5ot81/ ), go to SatisMeter, copy this into Settings / Integrations / Webhooks and save it.
+3. Select which channel we can send the feedback to, and click "Save changes".
 
-3. In Zapier select you Slack account.
-
-4. If you don't need to filter triggers, click Continue.
-
-5. Specify, to what Slack channels, whom and how the messages are sent
-
-![How messages are sent?](https://cloud.githubusercontent.com/assets/12846380/8159839/df82bf74-136a-11e5-9271-693016bcdbf1.png)
-
-Done, just test your setting!
-
-One thing you should know, SatisMeter sends two triggers, first when user clicks on the score, second after they send feedback. You can filter the first one out on the step 4, if you want to react only on verbal feedback
+The integration should be up and running!
