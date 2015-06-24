@@ -20,7 +20,7 @@ satismeter({
 </script>
 ```
 
-Segment users installing SatisMeter via Segment need to call the Identify function in your Segment code, see [here](https://segment.com/docs/libraries/analytics.js/#identify. 
+Segment users installing SatisMeter via Segment need to call the Identify function in your Segment code, see [here](https://segment.com/docs/libraries/analytics.js/#identify). 
 
 Segment automatically assigns an anonymous ID to users, so you can leave the userId and other traits empty, just use this inside your segment code: 
 ```javascript
