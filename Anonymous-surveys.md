@@ -20,5 +20,6 @@ satismeter({
 </script>
 ```
 
+Segment users installing SatisMeter via Segment need to call the Identify function in your Segment code, see [here](https://segment.com/docs/libraries/analytics.js/#identify. 
 
-Segment users installing SatisMeter via Segment do not need this, Segment automatically assigns an [anonymous ID](https://segment.com/docs/libraries/analytics.js/#identify) to users so assigning alias ID yourself should not be necessary.
+Segment automatically assigns an anonymous ID to users, so you can leave the userId and other traits empty, just use: analytics.identify();  
