@@ -10,4 +10,4 @@ When your customers click on the survey, they are taken to our landing page, whe
 
 You can check the results in our Dashboard, or integrate it into other analytic services.
 
-The templates we provide need to be configured with your SatisMeter write key.
+The templates we provide need to be configured with your SatisMeter write key, please contact our [support](mailto:support@satismeter.com) for the template.
