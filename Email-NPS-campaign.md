@@ -1,5 +1,5 @@
 We do not send email surveys directly from our platform, but we provide email templates for several customer communication services like Intercom.io, Customer.io, Mixpanel or MailChimp.
-![MailChimp template editor](https://cloud.githubusercontent.com/assets/12846380/8572276/dffab14a-258b-11e5-983a-ca245dc2ff3d.png)
+![MailChimp template editor](https://cloud.githubusercontent.com/assets/12846380/8574224/e369fb24-2595-11e5-919a-79e87e71cd92.png)
 
 After your NPS campaign is created, your customers will get the email according to the campaign settings.
 
