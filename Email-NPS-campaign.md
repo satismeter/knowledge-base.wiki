@@ -3,7 +3,7 @@ We do not send email surveys directly from our platform, but we provide email te
 
 After your NPS campaign is created, your customers will get the email according to the campaign settings.
 
-![Sent email](https://cloud.githubusercontent.com/assets/12846380/8573115/38b24b1e-2590-11e5-8ce8-3036cc11fecd.png)
+![Sent email](https://cloud.githubusercontent.com/assets/12846380/8574258/0feb6b9c-2596-11e5-927f-ffe677e01233.png)
 
 When your customers click on the survey, they are taken to our landing page, where they can leave verbal feedback. 
 ![SatisMeter landing page](https://cloud.githubusercontent.com/assets/12846380/8570239/552604a4-257f-11e5-9076-cea2d17aaacd.png)
