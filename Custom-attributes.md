@@ -11,7 +11,6 @@ satismeter({
   attributes: {
     plan: 'Business',
     age: '34'
-
   }
 });
 ```
