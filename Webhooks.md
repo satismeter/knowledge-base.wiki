@@ -13,6 +13,7 @@ Here is an example of the data we are sending to the web hook.
   "response": {
     "rating": 9,
     "feedback": "You are awesome!",
+    "completed": true,
     "created": "2015-07-31T19:48:07.648Z",
     "method": "In-app",
     "referrer": "https://app.satismeter.com/sample",
@@ -36,3 +37,8 @@ Here is an example of the data we are sending to the web hook.
   }
 }
 ```
+
+The webhook is actually called twice for each filled response:
+
+1. When a user rates you on 0-10 scale
+2. When a user fills in the verbal feedback (marked as completed=true)
