@@ -12,18 +12,17 @@ Here is an example of the data we are sending to the web hook.
 {
   "response": {
     "rating": 9,
-    "feedback": "You are awesome",
+    "feedback": "You are awesome!",
     "created": "2015-07-31T19:48:07.648Z",
     "method": "In-app",
     "referrer": "https://app.satismeter.com/sample",
     "project": "00000000000000",
     "ip": "88.100.78.186",
     "location":{
-      "country": "CZ",
-      "region": "52",
-      "city": "Prague",
-      "long": "Prague, Czech Republic",
-      "short": "Prague"
+      "country": "US",
+      "city": "Springfield",
+      "long": "Springfield, United States",
+      "short": "Springfield"
     },
     "user":{
       "name": "Homer Simpson",
