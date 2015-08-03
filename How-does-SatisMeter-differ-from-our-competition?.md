@@ -6,13 +6,13 @@ How do we differ from our competition:
 
 3. We can send the customer responses to over 100 customer analytics products using Segment.com or web hooks. You can analyze the responses together with other customer data that you gather via other tools of your choice (Mixpanel, Intercom etc.). 
 
-We also integrate directly with Intercom and can feed the feedback directly into your teams Slack channel.
+4. We also integrate directly with Intercom and can feed the feedback directly into your teams Slack channel.
 
-4. You can customize the design of the survey so that it matches your design.
+5. You can customize the design of the survey so that it matches your design.
 
-5. You can ask every user in their own language.
+6. You can ask every user in their own language.
 
-6. Pricing - At SatisMeter we charge for the filled responses. Our users pay only for the value they get without the risk of not getting responses. 
+7. Pricing - At SatisMeter we charge for the filled responses. Our users pay only for the value they get without the risk of not getting responses. 
 Most of our competitors charge per sent surveys. With response rate around 30% we think our offer is more than comparable!
 
 _SatisMeter is flexible new startup and we are rapidly evolving. If you are looking for additional features we don’t have right now, please [let us know](mailto:support@satismeter.com). We might find them useful and implement them._
