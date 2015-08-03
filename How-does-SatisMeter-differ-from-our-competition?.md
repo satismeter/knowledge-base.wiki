@@ -4,7 +4,7 @@ How do we differ from our competition:
 
 2. We support both in-app and email surveys. The in-app ones are best for getting customer focus when they are interacting with your product. Email ones are for the non-responders, typically for the users that stop using the product before we serve the survey.
 
-3. We can send the customer responses to over 100 customer analytics products using Segment.com or web hooks. You can analyze the responses together with other customer data that you gather via other tools of your choice (Mixpanel, Intercom etc.).
+3. We can send the customer responses to over 100 customer analytics products using Segment.com or web hooks. You can analyze the responses together with other customer data that you gather via other tools of your choice (Mixpanel, Intercom etc.). We also integrate directly with Intercom and can feed the feedback directly into your teams Slack channel.
 
 4. You can customize the design of the survey so that it matches your design.
 
