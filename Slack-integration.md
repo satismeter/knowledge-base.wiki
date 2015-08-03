@@ -12,3 +12,5 @@ You can see your customers name, his response, verbal feedback and his email add
 
 
 The integration should be up and running!
+
+Or you can use the AdRoll setup using Zapier, that enables you to have custom pictures and link to Customer Intercom profile: [http://plc.vc/how-we-use-nps-slack-intercom](http://plc.vc/how-we-use-nps-slack-intercom) 
