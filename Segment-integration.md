@@ -24,18 +24,19 @@ We can send completed survey responses to Segment which will distribute it to al
 
 ### Segment write key
 You should copy the Segment write key (Project settings / API KEYS / WRITE KEY) and paste it into SatisMeter (Integrations / Segment). 
-The write key looks like this: ```8lnHXS8z3lkCyNkFlggIvd59M2BXdSHn```
+The write key looks like this: `8lnHXS8z3lkCyNkFlggIvd59M2BXdSHn`
 
 ### SatisMeter traits and events
 When a user completes a survey the following traits are added to the user:
 
-rating: NPS rating (0-10)
-feedback: verbal feedback that user left  
+- `rating`: NPS rating (0-10)
+- `feedback`: verbal feedback that user left  
+
 We also record the following events  
-Viewed NPS Survey: The survey was shown to the user  
-Closed NPS Survey: User closed the survey without filling it  
-Answered NPS Survey: User filled the rating of NPS Survey  
-Completed NPS Survey: User completed the survey (including the follow-up question)
+- `Viewed NPS Survey`: The survey was shown to the user  
+- `Closed NPS Survey`: User closed the survey without filling it  
+- `Answered NPS Survey`: User filled the rating of NPS Survey  
+- `Completed NPS Survey`: User completed the survey (including the follow-up question)
 
 ## Troubleshooting
 ### The SatisMeter widget does not show up
