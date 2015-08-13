@@ -26,7 +26,7 @@ We can send completed survey responses to Segment which will distribute it to al
 
 ## Segment write key
 You should copy the Segment write key (Project settings / API KEYS / WRITE KEY) and paste it into SatisMeter (Integrations / Segment). 
-The write key looks like this: 8lnHXS8z3lkCyNkFlggIvd59M2BXdSHn
+The write key looks like this: ```8lnHXS8z3lkCyNkFlggIvd59M2BXdSHn```
 
 ## SatisMeter traits and events
 When a user completes a survey the following traits are added to the user:
