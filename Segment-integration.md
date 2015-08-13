@@ -2,12 +2,12 @@
 After you enable SatisMeter in Segment, the SatisMeter NPS survey will be shown to your customers.
 
 ## Getting started
-### Enable SatisMeter integrations
+### Enable the integration
 To get started you need to sign up to SatisMeter, and click the green button “Enable with Segment”. This will link your SatisMeter project with your Segment project and enable the integration.
 !["Enable with segment" button](https://cloud.githubusercontent.com/assets/12846380/9251740/edd579ca-41d4-11e5-9ebe-732156cbdb2f.png)
 
 ### Identify
-We need to identify the logged-in user for survey targeting.  This is done by calling an analytics.identify method. The supported traits are name, email and createdAt.
+We need to identify the logged-in user for survey targeting.  This is done by calling an analytics.identify method in your Segment snippet. The supported traits are name, email and createdAt.
 
 Here’s an example of the identify call:
 ```
