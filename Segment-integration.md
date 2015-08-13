@@ -1,15 +1,12 @@
-## About
-SatisMeter lets you collect user feedback using the Net Promoter® System straight from your web app. See it in action on our sample app.
-
-## How it works
+### How it works
 After you enable SatisMeter in Segment, the SatisMeter NPS survey will be shown to your customers.
 
-# Getting started
-## Enable SatisMeter integrations
+## Getting started
+### Enable SatisMeter integrations
 To get started you need to sign up to SatisMeter, and click the green button “Enable with Segment”. This will link your SatisMeter project with your Segment project and enable the integration.
 !["Enable with segment" button](https://cloud.githubusercontent.com/assets/12846380/9251740/edd579ca-41d4-11e5-9ebe-732156cbdb2f.png)
 
-## Identify
+### Identify
 We need to identify the logged-in user for survey targeting.  This is done by calling an analytics.identify method. The supported traits are name, email and createdAt.
 
 Here’s an example of the identify call:
@@ -21,14 +18,15 @@ analytics.identify('007', {
 });
 ```
 It is important to send the createdAt trait which tells us how long is the customer using your service. This way we can show the survey to people that already have some experience with your service.
+
 ## Sending data from SatisMeter back to Segment (optional)
 We can send completed survey responses to Segment which will distribute it to all your other Segment integrations.
 
-## Segment write key
+### Segment write key
 You should copy the Segment write key (Project settings / API KEYS / WRITE KEY) and paste it into SatisMeter (Integrations / Segment). 
 The write key looks like this: ```8lnHXS8z3lkCyNkFlggIvd59M2BXdSHn```
 
-## SatisMeter traits and events
+### SatisMeter traits and events
 When a user completes a survey the following traits are added to the user:
 rating: NPS rating (0-10)
 feedback: verbal feedback that user left
