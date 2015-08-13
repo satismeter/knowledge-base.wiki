@@ -29,8 +29,8 @@ The write key looks like this: `8lnHXS8z3lkCyNkFlggIvd59M2BXdSHn`
 ### SatisMeter traits and events
 When a user completes a survey the following traits are added to the user:
 
-- `rating`: NPS rating (0-10)
-- `feedback`: verbal feedback that user left  
+- `NPS_rating`: NPS rating (0-10)
+- `NPS_comment`: verbal feedback that user left  
 
 We also record the following events  
 - `Viewed NPS Survey`: The survey was shown to the user  
