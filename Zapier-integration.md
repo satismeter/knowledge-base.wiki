@@ -1,4 +1,4 @@
-1.In Zapier "make a Zap!", on the left side set Webhook/ Catch hook, on the right set the service you want to connect (for our example we use Slack/Send new message).
+1. In Zapier "make a Zap!", on the left side set Webhook/ Catch hook, on the right set the service you want to connect (for our example we use Slack/Send new message).
 
 ![Create new zap!](https://cloud.githubusercontent.com/assets/12846380/8159809/917885d4-136a-11e5-9481-d6f3dfbbcb3b.png)
 
