@@ -1,6 +1,6 @@
 Step 1  
-In [Zapier](https://zapier.com) "make a Zap!". 
-On the left side set Webhooks by Zapier/ Catch hook, on the right set the service you want to connect to SatisMeter (for our example we use Slack/ Send new message).
+In [Zapier](https://zapier.com) "make a Zap!".
+On the left side set Webhooks by Zapier/ Catch hook, on the right set the service you want to connect to SatisMeter (for our example we use Slack/ Send new message).  
 
 ![Create new zap!](https://cloud.githubusercontent.com/assets/12846380/9525123/db7278c8-4ce2-11e5-8bf7-f0117b1bd325.png)
 
@@ -12,10 +12,12 @@ In Zapier select your account for the service you want to integrate with (Slack 
 
 Step 4  
 If you don't need to filter triggers, click Continue.  
+
 ![Create new zap!](https://cloud.githubusercontent.com/assets/12846380/9525572/02fe16fc-4ce5-11e5-80de-a32d419de0db.png)
 
 Step 5  
 Specify to what channels, whom and how the messages are sent  
+
 ![How messages are sent?](https://cloud.githubusercontent.com/assets/12846380/8159839/df82bf74-136a-11e5-9271-693016bcdbf1.png)
 
 Done, just test your setting!  
