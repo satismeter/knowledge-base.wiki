@@ -21,5 +21,7 @@ Specify to what channels, whom and how the messages are sent
 ![How messages are sent?](https://cloud.githubusercontent.com/assets/12846380/8159839/df82bf74-136a-11e5-9271-693016bcdbf1.png)
 
 Done, just test your setting!  
+
+You can check out the AdRoll setup that enables you to have custom pictures and link to Customer Intercom profile: [Zapier](http://plc.vc/how-we-use-nps-slack-intercom)
   
 *One thing you should know, SatisMeter sends two triggers, first one when user clicks on the NPS score, second one after they send feedback. If you want to react only on verbal feedback, you can filter the first trigger out on the Step 4.*
