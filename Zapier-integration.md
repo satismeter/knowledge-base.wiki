@@ -20,4 +20,4 @@ Specify to what Slack channels, whom and how the messages are sent
 
 Done, just test your setting!  
   
-*One thing you should know, SatisMeter sends two triggers, first when user clicks on the score, second after they send feedback. You can filter the first one out on the Step 4, if you want to react only on verbal feedback.*
+*One thing you should know, SatisMeter sends two triggers, first one when user clicks on the score, second one after they send feedback. If you want to react only on verbal feedback, you can filter the first one out on the Step 4.*
