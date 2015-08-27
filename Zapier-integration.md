@@ -8,16 +8,16 @@ Step 2
 Zapier generates web hook URL (something like this: https://zapier.com/hooks/catch/b5ot81/ ), go to SatisMeter, copy this URL into Settings/ Integrations/ Webhooks and save it.
 
 Step 3  
-In Zapier select your Slack account.
+In Zapier select your account for the service you want to integrate with (Slack for our example).
 
 Step 4  
 If you don't need to filter triggers, click Continue.
 
 Step 5  
-Specify to what Slack channels, whom and how the messages are sent
+Specify to what channels, whom and how the messages are sent
 
 ![How messages are sent?](https://cloud.githubusercontent.com/assets/12846380/8159839/df82bf74-136a-11e5-9271-693016bcdbf1.png)
 
 Done, just test your setting!  
   
-*One thing you should know, SatisMeter sends two triggers, first one when user clicks on the score, second one after they send feedback. If you want to react only on verbal feedback, you can filter the first one out on the Step 4.*
+*One thing you should know, SatisMeter sends two triggers, first one when user clicks on the NPS score, second one after they send feedback. If you want to react only on verbal feedback, you can filter the first trigger out on the Step 4.*
