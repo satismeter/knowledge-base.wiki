@@ -1,8 +1,8 @@
 Step 1  
 In [Zapier](https://zapier.com) "make a Zap!". 
-On the left side set Webhook/ Catch hook, on the right set the service you want to connect to SatisMeter (for our example we use Slack/ Send new message).
+On the left side set Webhooks by Zapier/ Catch hook, on the right set the service you want to connect to SatisMeter (for our example we use Slack/ Send new message).
 
-![Create new zap!](https://cloud.githubusercontent.com/assets/12846380/8159809/917885d4-136a-11e5-9481-d6f3dfbbcb3b.png)
+![Create new zap!](https://cloud.githubusercontent.com/assets/12846380/9525123/db7278c8-4ce2-11e5-8bf7-f0117b1bd325.png)
 
 Step 2  
 Zapier generates web hook URL (something like this: https://zapier.com/hooks/catch/b5ot81/ ), go to SatisMeter, copy this URL into Settings/ Integrations/ Webhooks and save it.
