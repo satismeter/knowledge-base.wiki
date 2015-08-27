@@ -12,6 +12,7 @@ In Zapier select your account for the service you want to integrate with (Slack 
 
 Step 4  
 If you don't need to filter triggers, click Continue.
+![Create new zap!](https://cloud.githubusercontent.com/assets/12846380/9525572/02fe16fc-4ce5-11e5-80de-a32d419de0db.png)
 
 Step 5  
 Specify to what channels, whom and how the messages are sent
