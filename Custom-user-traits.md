@@ -6,12 +6,10 @@ Here is a sample of code snippet that sends custom user traits:
 satismeter({
   token: 'XXXXX',
   user: {
-    id: '123',
-    traits: {
-      plan: 'Business',
-      age: '34'
-    }
-  }
+    id: '123'
+  },
+  plan: 'Business',
+  age: '34'
 });
 ```
 
