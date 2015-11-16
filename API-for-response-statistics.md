@@ -5,7 +5,7 @@ SatisMeter provides REST API to retrieve the following response statistics in JS
 * NPS over the time period
 * Frequency of ratings
 
-You need to do following to retrieve the data:
+To retrieve the data you need to do following:
 
 * Open API keys in SatisMeter (Settings / Integrations / API keys) and note Project ID and Read Key
 * Run the following command, replace XXXXX for Project ID and YYYYY for Read Key
