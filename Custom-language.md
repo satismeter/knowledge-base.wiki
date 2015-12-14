@@ -1,4 +1,4 @@
-You can set survey language on user basis.
+You can set survey language on per-user basis.
 
 Here is a sample of code snippet that sets language:
 
@@ -13,10 +13,29 @@ satismeter({
 ```
 
 
-Segment users can add traits like this:
+Segment users can set language like this:
  
 ```javascript
 analytics.identify('007', {
   language: 'pt-br'
 });
 ```
+
+# Supported Languages
+
+|Language|Code|
+|--------|----|
+|Czech|cs|
+|Danish|da|
+|Dutch|nl|
+|English|en|
+|German|de|
+|French|fr|
+|Italian|it|
+|Polish|pl|
+|Brazilian Portuguese|pt-br|
+|Russian|ru|
+|Slovak|sk|
+|Spanish|es|
+|Swedish|sv|
+|Turkish|tr|
