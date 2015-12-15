@@ -33,6 +33,7 @@ analytics.identify('007', {
 |French|fr|
 |Italian|it|
 |Polish|pl|
+|Portuguese|pt|
 |Brazilian Portuguese|pt-br|
 |Russian|ru|
 |Slovak|sk|
