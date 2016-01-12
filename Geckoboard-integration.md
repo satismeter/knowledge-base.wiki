@@ -3,7 +3,7 @@ Geckoboard integration allows SatisMeter users to have the NPS results on their 
 ![Geckoboard dashboard](https://cloud.githubusercontent.com/assets/12846380/12266490/be610fc4-b943-11e5-80f3-8309b238629d.png)
 
 To add the NPS to your Geckoboard, click on the green "Add widget" button and choose "Custom Widgets".
-The two widget types supported at the moment are the Line chart for the NPS trend graph and Geck-O-Meter for the NPS number.
+The two widget types supported at the moment are the Line chart for the NPS trend graph and Geck-O-Meter for the NPS score.
 
 ## NPS trend graph
 ![NPS line chart](https://cloud.githubusercontent.com/assets/12846380/12267404/4180f442-b948-11e5-8d02-ae69fba134c9.png)
@@ -20,7 +20,7 @@ _Replace YYYYYY the SatisMeter Read key, see [here] (https://cloud.githubusercon
 * Y-axis minimum (optional): -100
 * Y-axis maximum (optional): 100
 
-## NPS number
+## NPS score
 ![NPS Geck-O-Meter](https://cloud.githubusercontent.com/assets/12846380/12267405/41812ade-b948-11e5-9b6e-1f00aef7b3b7.png)
 
 ### Settings:
