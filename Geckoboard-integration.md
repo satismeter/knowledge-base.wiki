@@ -9,10 +9,10 @@ The two widget types supported at the moment are the Line chart for the NPS tren
 ![NPS line chart](https://cloud.githubusercontent.com/assets/12846380/12267404/4180f442-b948-11e5-8d02-ae69fba134c9.png)
 ### Settings:
 * Method: Polling
-* URL data feed: https://app.satismeter.com/api/geckoboard/XXXXXX/trend?interval=year
+* URL data feed: https://app.satismeter.com/api/geckoboard/XXXXXX/trend?interval=year 
 _Replace the XXXXXX with your SatisMeter Project ID, see [here](https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)._
 _To change the time interval for the graph, just change the word "year" at the end of this URL with "month", "day" or "hour"._
-* API key (optional): YYYYYY
+* API key (optional): YYYYYY 
 _Replace YYYYYY the SatisMeter Read key, see [here] (https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)_
 * Append URL tokens: No
 * Data Feed format: JSON
