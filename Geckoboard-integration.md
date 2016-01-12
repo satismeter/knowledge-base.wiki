@@ -1,4 +1,4 @@
-Geckoboard integration allows SatisMeter users to have the NPS results on their Geckoboard dashboard.
+Geckoboard integration allows SatisMeter users to see the current NPS results on their Geckoboard dashboard.
 
 ![Geckoboard dashboard](https://cloud.githubusercontent.com/assets/12846380/12266490/be610fc4-b943-11e5-80f3-8309b238629d.png)
 
@@ -10,9 +10,9 @@ The two widget types supported at the moment are the Line chart for the NPS tren
 ### Settings:
 * Method: Polling
 * URL data feed: https://app.satismeter.com/api/geckoboard/XXXXXX/trend?interval=year 
-_Replace the XXXXXX with your Project ID from SatisMeter / Settings / Integrations / API keys, see [here](https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)._
-_To change the time interval for the graph, just change the word "year" at the end of URL with "month", "day" or "hour"._
-* API key (optional): YYYYYY 
+_Replace the XXXXXX with your Project ID from SatisMeter / Settings / Integrations / API keys, see [here](https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)._  
+_To change the graph time interval, replace the word "year" at the end of URL with "month", "day" or "hour"._
+* API key (optional): YYYYYY  
 _Replace YYYYYY with the Read key from SatisMeter / Settings / Integrations / API Keys, see [here] (https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)_
 * Append URL tokens: No
 * Data Feed format: JSON
@@ -27,8 +27,8 @@ _Replace YYYYYY with the Read key from SatisMeter / Settings / Integrations / AP
 * Method: Polling
 * URL data feed: https://app.satismeter.com/api/geckoboard/XXXXXX/score?interval=year
 _Replace the XXXXXX with your Project ID from SatisMeter / Settings / Integrations / API keys, see [here](https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)._
-_To change the time interval for the graph, just change the word "year" at the end of URL with "month", "day" or "hour"._
-* API key (optional): YYYYYY
+_To change the time interval for which the score is counted, replace the word "year" at the end of URL with "month", "day" or "hour"._
+* API key (optional): YYYYYY  
 _Replace YYYYYY with the Read key from SatisMeter / Settings / Integrations / API Keys, see [here] (https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)_
 * Append URL tokens: No
 * Data Feed format: JSON
