@@ -1,8 +1,8 @@
-Geckoboard integration allows SatisMeter users to have the NPS results on their Geckoboard dashboard among other business stats.
+Geckoboard integration allows SatisMeter users to have the NPS results on their Geckoboard dashboard.
 
 ![Geckoboard dashboard](https://cloud.githubusercontent.com/assets/12846380/12266490/be610fc4-b943-11e5-80f3-8309b238629d.png)
 
-To add the NPS to your Geckoboard, click on the green "Add widget" button and choose "Custom Widgets".
+To add the NPS stats, click on the green "Add widget" button on your Geckoboard and choose "Custom Widgets".
 The two widget types supported at the moment are the Line chart for the NPS trend graph and Geck-O-Meter for the NPS score.
 
 ## NPS trend graph
@@ -10,10 +10,10 @@ The two widget types supported at the moment are the Line chart for the NPS tren
 ### Settings:
 * Method: Polling
 * URL data feed: https://app.satismeter.com/api/geckoboard/XXXXXX/trend?interval=year 
-_Replace the XXXXXX with your SatisMeter Project ID, see [here](https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)._
+_Replace the XXXXXX with your Project ID from SatisMeter / Settings / Integrations / API keys, see [here](https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)._
 _To change the time interval for the graph, just change the word "year" at the end of this URL with "month", "day" or "hour"._
 * API key (optional): YYYYYY 
-_Replace YYYYYY the SatisMeter Read key, see [here] (https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)_
+_Replace YYYYYY with the Read key from SatisMeter / Settings / Integrations / API Keys, see [here] (https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)_
 * Append URL tokens: No
 * Data Feed format: JSON
 * HTTP Request Type: GET
@@ -26,10 +26,10 @@ _Replace YYYYYY the SatisMeter Read key, see [here] (https://cloud.githubusercon
 ### Settings:
 * Method: Polling
 * URL data feed: https://app.satismeter.com/api/geckoboard/XXXXXX/score?interval=year
-_Replace the XXXXXX with your SatisMeter Project ID, see [here](https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)._
+_Replace the XXXXXX with your Project ID from SatisMeter / Settings / Integrations / API keys, see [here](https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)._
 _To change the time interval for the graph, just change the word "year" at the end of this URL with "month", "day" or "hour"._
 * API key (optional): YYYYYY
-_Replace YYYYYY the SatisMeter Read key, see [here] (https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)_
+_Replace YYYYYY with the Read key from SatisMeter / Settings / Integrations / API Keys, see [here] (https://cloud.githubusercontent.com/assets/12846380/12267475/90961b2a-b948-11e5-9fa1-c542f15b651c.png)_
 * Append URL tokens: No
 * Data Feed format: JSON
 * HTTP Request Type: GET
