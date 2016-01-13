@@ -11,7 +11,7 @@ The two widget types supported at the moment are the Line chart for the NPS tren
 * Method: Polling
 * URL data feed: https://app.satismeter.com/api/geckoboard/XXXXXX/trend?interval=year 
 _Replace the XXXXXX with your Project ID from SatisMeter / Settings / Integrations / API keys, see [here](https://cloud.githubusercontent.com/assets/12846380/12276147/7a9fb282-b974-11e5-9064-7091d20ae04c.png)._  
-_To change the time interval of the graph, replace the word "year" at the end of URL with "month", "day" or "hour"._
+_To change the time interval of the graph, replace the word "year" at the end of URL with "month", "week" or "day"._
 * API key (optional): YYYYYY  
 _Replace YYYYYY with the Read key from SatisMeter / Settings / Integrations / API Keys, see [here] (https://cloud.githubusercontent.com/assets/12846380/12276147/7a9fb282-b974-11e5-9064-7091d20ae04c.png)._
 * Append URL tokens: No
@@ -27,7 +27,7 @@ _Replace YYYYYY with the Read key from SatisMeter / Settings / Integrations / AP
 * Method: Polling
 * URL data feed: https://app.satismeter.com/api/geckoboard/XXXXXX/score?interval=year  
 _Replace the XXXXXX with your Project ID from SatisMeter / Settings / Integrations / API keys, see [here](https://cloud.githubusercontent.com/assets/12846380/12276147/7a9fb282-b974-11e5-9064-7091d20ae04c.png)._  
-_To change the time interval for which the score is counted, replace the word "year" at the end of URL with "month", "day" or "hour"._  
+_To change the time interval for which the score is counted, replace the word "year" at the end of URL with "month", "week" or "day"._  
 * API key (optional): YYYYYY  
 _Replace YYYYYY with the Read key from SatisMeter / Settings / Integrations / API Keys, see [here] (https://cloud.githubusercontent.com/assets/12846380/12276147/7a9fb282-b974-11e5-9064-7091d20ae04c.png)_
 * Append URL tokens: No
