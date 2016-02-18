@@ -1,15 +1,12 @@
-With direct integration we can send verbal feedback of your customers directly into Slack. 
+With direct integration SatisMeter can send verbal feedback of your customers directly into Slack. 
 You can see your customers name, his response, verbal feedback and his email address at the end of the message.
 
 ![Slack message](https://cloud.githubusercontent.com/assets/12846380/8208600/c13fd296-1508-11e5-9697-39f858c89e0e.png)
 
 
-1. To integrate with Slack go to https://api.slack.com/web, copy the token in Authentication section (for first time integrations you need to "Create token" first). If you have more Slack teams, copy the token for the right team.
- 
-2. Paste this token into Slack API key in SatisMeter: Settings /Integrations /Slack.
+1. To integrate with Slack go to Settings / Integrations / Slack in SatisMeter and click the _Add to Slack_ button.
 
-3. Select which channel we can send the feedback to, and click "Save changes".
-
+2. Select which channel we can send the feedback to, and click _Authorize_.
 
 The integration should be up and running!
 
