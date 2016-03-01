@@ -29,7 +29,7 @@ _Replace YYYYYY with the Read key from SatisMeter / Settings / Integrations / AP
 _Replace the XXXXXX with your Project ID from SatisMeter / Settings / Integrations / API keys, see [here](https://cloud.githubusercontent.com/assets/12846380/12276147/7a9fb282-b974-11e5-9064-7091d20ae04c.png)._  
 _To change the time interval for which the score is counted, replace the word "year" at the end of URL with "month", "week" or "day"._  
 * API key (optional): YYYYYY  
-_Replace YYYYYY with the Read key from SatisMeter / Settings / Integrations / API Keys, see [here] (https://cloud.githubusercontent.com/assets/12846380/12276147/7a9fb282-b974-11e5-9064-7091d20ae04c.png)_
+_Replace YYYYYY with the Read key from SatisMeter / Settings / Integrations / API Keys, see [here] (https://cloud.githubusercontent.com/assets/12846380/12276147/7a9fb282-b974-11e5-9064-7091d20ae04c.png)._
 * Append URL tokens: No
 * Data Feed format: JSON
 * HTTP Request Type: GET
