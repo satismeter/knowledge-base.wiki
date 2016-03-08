@@ -4,12 +4,12 @@ Here is a sample of code snippet that sends custom user traits:
 
 ```javascript
 satismeter({
-  token: 'XXXXX',
-  user: {
-    id: '123'
-  },
-  plan: 'Business',
-  age: '34'
+  writeKey: 'XXXXX',
+  userId: '123',
+  traits: {
+    plan: 'Business',
+    age: '34'
+  }
 });
 ```
 
