@@ -1,6 +1,6 @@
 We can send email surveys as an addition to in-app surveys directly from our platform.
 
-However some of our customers prefer to use their own customer communication service, so we provide email templates for Intercom.io, Customer.io, Mixpanel, MailChimp etc.
+However some of our customers prefer to use their own customer communication service, so we provide email templates for Intercom.io, Customer.io, Mixpanel, dotmailer, MailChimp etc.
 
 ![MailChimp template editor](https://cloud.githubusercontent.com/assets/12846380/8574224/e369fb24-2595-11e5-919a-79e87e71cd92.png)
 
