@@ -1,8 +1,6 @@
 Integrating SatisMeter with Intercom should be a breeze.
 
-First step is to set up SatisMeter in-app survey and have Intercom account. If you are Segment user, you can just enable SatisMeter service in Segment, and you are ready for the next step. Other users have to sign up for SatisMeter account and copy the code we provide into their web app.
-
-Once SatisMeter is up and running, go to Integrations in SatisMeter settings, and fill in Intercom app ID and Intercom write key, so that SatisMeter can add survey responses into Intercom user database and views.
+First step is to set up SatisMeter in-app survey and have Intercom account. Once SatisMeter is up and running, go to Integrations / Intercom in SatisMeter settings, click Connect with Intercom, and grant access to your Intercom project so that SatisMeter can add survey responses into Intercom user database and views.
 
 ### SatisMeter attributes sent to Intercom
 
