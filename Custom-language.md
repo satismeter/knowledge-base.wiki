@@ -25,13 +25,17 @@ analytics.identify('007', {
 
 |Language|Code|
 |--------|----|
+|Chinese|zh|
 |Czech|cs|
 |Danish|da|
 |Dutch|nl|
 |English|en|
 |German|de|
 |French|fr|
+|Indonesian|id|
 |Italian|it|
+|Latvian|lv|
+|Persian|fa|
 |Polish|pl|
 |Portuguese|pt|
 |Brazilian Portuguese|pt-br|
