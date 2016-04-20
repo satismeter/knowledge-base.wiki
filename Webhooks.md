@@ -38,7 +38,7 @@ Here is an example of the data we are sending to the web hook.
 }
 ```
 
-The webhook is actually called twice for each filled response:
+The webhook is called twice for each filled response:
 
 1. When a user rates you on 0-10 scale
 2. When a user fills in the verbal feedback (marked as `"completed": true`)
