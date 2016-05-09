@@ -1,4 +1,4 @@
-To install SatisMeter into your Shopify theme, add the following snippet to the line above the </head> tag on your main theme.liquid template file.
+To install SatisMeter into your Shopify theme, add the following snippet to the line above the `</head> tag on your main theme.liquid template file.
 
 ![Shopify](https://cloud.githubusercontent.com/assets/10656/15112464/af84e856-15ee-11e6-9cc3-44ff0a9c413b.png)
 
