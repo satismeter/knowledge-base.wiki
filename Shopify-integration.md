@@ -21,4 +21,4 @@ satismeter({
 {% endif %}
 ```
 
-You will need to replace YOUR_WRITE_KEY above with your actual write key (you can find it in SatisMeter Settings / Integrations / API keys).
+You will need to replace YOUR_WRITE_KEY above with your actual Write key (you can find it in SatisMeter Settings / Integrations / API keys).
