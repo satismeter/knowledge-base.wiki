@@ -2,6 +2,8 @@ To install SatisMeter into your Shopify theme, add the following snippet to the 
 
 ![Shopify](https://cloud.githubusercontent.com/assets/10656/15112464/af84e856-15ee-11e6-9cc3-44ff0a9c413b.png)
 
+![Shopify code](https://cloud.githubusercontent.com/assets/10656/15112643/cc846b88-15ef-11e6-81c6-4d9a5414eb49.png)
+
 ```html
 {% if customer %}
 <script>
