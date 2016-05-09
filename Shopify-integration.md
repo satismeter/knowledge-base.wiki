@@ -1,5 +1,7 @@
 To install SatisMeter into your Shopify theme, add the following snippet to the line above the </head> tag on your main theme.liquid template file.
 
+![Shopify](https://cloud.githubusercontent.com/assets/10656/15112464/af84e856-15ee-11e6-9cc3-44ff0a9c413b.png)
+
 ```html
 {% if customer %}
 <script>
@@ -17,4 +19,4 @@ satismeter({
 {% endif %}
 ```
 
-You will need to replace YOUR_WRITE_KEY above with your real write key (you can find it in SatisMeter Settings / Integrations / API keys).
+You will need to replace YOUR_WRITE_KEY above with your actual write key (you can find it in SatisMeter Settings / Integrations / API keys).
