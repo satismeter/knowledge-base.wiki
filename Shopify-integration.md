@@ -4,7 +4,7 @@ To install SatisMeter into the Shopify Thank You page, head to your Settings > C
 
 ![Shopify checkout page](https://cloud.githubusercontent.com/assets/12846380/15140105/f8006898-1699-11e6-8b05-64eff1d113d8.png)
 
-Scroll down to the “Additional content scripts” field, shown above, and paste the following code :
+Scroll down to the “Additional content scripts” field as shown above, and paste the following code :
 ```html
 {% if customer %}
 <script>
