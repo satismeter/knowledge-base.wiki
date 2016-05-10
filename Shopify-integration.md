@@ -1,9 +1,10 @@
-To install SatisMeter into your Shopify theme, add the following snippet to the line above the `</head>` tag on your main theme.liquid template file.
+![Shopify with SatisMeter widget](https://cloud.githubusercontent.com/assets/12846380/15139934/063d265e-1699-11e6-98b4-9b0cdee17eb4.png)
 
-![Shopify](https://cloud.githubusercontent.com/assets/10656/15112464/af84e856-15ee-11e6-9cc3-44ff0a9c413b.png)
+To install SatisMeter into the Thank You page, head to your Settings > Checkout page: http://myshopify.com/admin/settings/checkout
 
-![Shopify code](https://cloud.githubusercontent.com/assets/10656/15112643/cc846b88-15ef-11e6-81c6-4d9a5414eb49.png)
+![Shopify checkout page](https://cloud.githubusercontent.com/assets/12846380/15140105/f8006898-1699-11e6-8b05-64eff1d113d8.png)
 
+Scroll down to the “Additional content scripts” field, shown above, and paste the following code :
 ```html
 {% if customer %}
 <script>
@@ -20,5 +21,7 @@ satismeter({
 </script>
 {% endif %}
 ```
+You need to replace YOUR_WRITE_KEY above with your actual Write key (you can find it in SatisMeter Settings / Integrations / API keys).
 
-You will need to replace YOUR_WRITE_KEY above with your actual Write key (you can find it in SatisMeter Settings / Integrations / API keys).
+To show SatisMeter pop-up on the right-hand side, go to SatisMeter Settings / Customize Survey / Position on Screen, and change the value from "Footer" to "Bottom Right", as seen below:
+![SatisMeter Position on Screen](https://cloud.githubusercontent.com/assets/12846380/15140249/87a2ec28-169a-11e6-9ad9-62bfaa9487ed.png)
