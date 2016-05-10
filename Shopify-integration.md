@@ -1,6 +1,6 @@
 ![Shopify with SatisMeter widget](https://cloud.githubusercontent.com/assets/12846380/15139934/063d265e-1699-11e6-98b4-9b0cdee17eb4.png)
 
-To install SatisMeter into the Thank You page, head to your Settings > Checkout page: http://myshopify.com/admin/settings/checkout
+To install SatisMeter into the Shopify Thank You page, head to your Settings > Checkout page: http://myshopify.com/admin/settings/checkout
 
 ![Shopify checkout page](https://cloud.githubusercontent.com/assets/12846380/15140105/f8006898-1699-11e6-8b05-64eff1d113d8.png)
 
