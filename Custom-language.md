@@ -35,6 +35,7 @@ analytics.identify('007', {
 |Indonesian|id|
 |Italian|it|
 |Latvian|lv|
+|Norwegian|no|
 |Persian|fa|
 |Polish|pl|
 |Portuguese|pt|
