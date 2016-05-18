@@ -7,8 +7,9 @@ satismeter({
   writeKey: 'XXXXX',
   userId: '123',
   traits: {
+    name: 'Bill Gates',
     plan: 'Business',
-    age: '34'
+    age: '60'
   }
 });
 ```
