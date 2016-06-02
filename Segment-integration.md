@@ -7,7 +7,8 @@ To get started you need to sign up to SatisMeter, and click the green button “
 !["Enable with segment" button](https://cloud.githubusercontent.com/assets/12846380/9251740/edd579ca-41d4-11e5-9ebe-732156cbdb2f.png)
 
 ### Identify
-We need to identify the logged-in user for survey targeting.  This is done by calling an `analytics.identify` method in your Segment snippet. The supported traits are `name`, `email` and `createdAt`.
+
+We need to identify the logged-in user for survey targeting. This is done by calling an `analytics.identify` method using the [analytics.js](https://segment.com/docs/libraries/analytics.js/) library. The recommended traits are `name`, `email` and `createdAt`, however SatisMeter will collect any other traits you'd like to see next to feedback from your customers.
 
 Here’s an example of the identify call:
 ```
@@ -17,7 +18,10 @@ analytics.identify('007', {
  createdAt: ‘2015-06-16T09:19:47.155Z’
 });
 ```
+
 It is important to send the `createdAt` trait which tells us how long is the customer using your service. This way we can show the survey to people that already have some experience with your service.
+
+You can also send additional traits you don't have available on client-side using one of the [server libraries](https://segment.com/docs/libraries/#server) provided by Segment.
 
 ## Sending data from SatisMeter back to Segment (optional)
 We can send completed survey responses to Segment which will distribute it to all your other Segment integrations.
