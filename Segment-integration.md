@@ -8,6 +8,8 @@ To get started you need to sign up to SatisMeter, and click the green button “
 
 # Identify
 
+## Client-side integration
+
 We need to identify the logged-in user for survey targeting. This is done by calling an `analytics.identify` method using the [analytics.js](https://segment.com/docs/libraries/analytics.js/) library. The recommended traits are `name`, `email` and `createdAt`, however SatisMeter will collect any other traits you'd like to see next to feedback from your customers.
 
 Here’s an example of the identify call:
@@ -20,6 +22,8 @@ analytics.identify('007', {
 ```
 
 It is important to send the `createdAt` trait which tells us how long is the customer using your service. This way we can show the survey to people that already have some experience with your service.
+
+## Server-side integration
 
 You can also send additional traits you don't have available on client-side using one of the [server libraries](https://segment.com/docs/libraries/#server) provided by Segment.
 
