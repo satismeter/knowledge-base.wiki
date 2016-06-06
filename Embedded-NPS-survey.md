@@ -1,10 +1,11 @@
+
 By default our survey is shown as a popup window in the bottom portion of a web page.
 
 Alternatively the survey can be embedded directly into a web page so that it feels like a natural part of the page.
  
 ![Embedded survey](https://cloud.githubusercontent.com/assets/10656/11482933/dad69346-97a5-11e5-9866-8a778944ac12.png)
 
-The can be done using the following snippet:
+This can be done using the following snippet:
 
 ```js
 satismeter({
