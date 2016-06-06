@@ -1,12 +1,12 @@
-### How it works
+# How it works
 After you enable SatisMeter in Segment, the SatisMeter NPS survey will be shown to your customers.
 
-### To get started, enable the integration
+# Get started
 To get started you need to sign up to SatisMeter, and click the green button “Enable with Segment”. This will link your SatisMeter project with your Segment project and enable the integration.
 
 !["Enable with segment" button](https://cloud.githubusercontent.com/assets/12846380/9251740/edd579ca-41d4-11e5-9ebe-732156cbdb2f.png)
 
-### Identify
+# Identify
 
 We need to identify the logged-in user for survey targeting. This is done by calling an `analytics.identify` method using the [analytics.js](https://segment.com/docs/libraries/analytics.js/) library. The recommended traits are `name`, `email` and `createdAt`, however SatisMeter will collect any other traits you'd like to see next to feedback from your customers.
 
@@ -23,14 +23,14 @@ It is important to send the `createdAt` trait which tells us how long is the cus
 
 You can also send additional traits you don't have available on client-side using one of the [server libraries](https://segment.com/docs/libraries/#server) provided by Segment.
 
-## Sending data from SatisMeter back to Segment (optional)
+# Sending data from SatisMeter back to Segment (optional)
 We can send completed survey responses to Segment which will distribute it to all your other Segment integrations.
 
-### Segment write key
+## Segment write key
 You should copy the Segment write key (Project settings / API KEYS / WRITE KEY) and paste it into SatisMeter (Integrations / Segment). 
 The write key looks like this: `8lnHXS8z3lkCyNkFlggIvd59M2BXdSHn`
 
-### SatisMeter traits and events
+## SatisMeter traits and events
 When a user completes a survey the following traits are added to the user:
 
 - `NPS_rating`: NPS rating (0-10)
@@ -43,10 +43,10 @@ We also record the following events
 - `Answered NPS Survey`: User filled the rating of NPS Survey  
 - `Completed NPS Survey`: User completed the survey (including the follow-up question)
 
-## Troubleshooting
-### The SatisMeter widget does not show up
+# Troubleshooting
+## The SatisMeter widget does not show up
 Make sure you are sending an `analytics.identify()` call when the page is loaded. If you are calling this method, make sure SatisMeter survey has a reason to be displayed. The widget will not display unless the customer fits your targeting settings.
 
-### The SatisMeter widget shows up right after sign-up
+## The SatisMeter widget shows up right after sign-up
 It is important to send the `createdAt` trait to `analytics.identify()` method. Without this SatisMeter widget will be shown right after sign-up to every user that fits your other targeting settings.
 You can change the targeting settings in Targeting section of SatisMeter settings.
