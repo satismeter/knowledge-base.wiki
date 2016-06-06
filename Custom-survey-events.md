@@ -1,9 +1,9 @@
-SatisMeter survey for web support the following javascript events:
+SatisMeter’s survey for web supports the following javascript events:
 - display - survey was displayed
-- dismiss - survey was dismissed without leaving the feedback
+- dismiss - survey was dismissed without leaving feedback
 - submit - survey was completed
 
-These events can be used on client-side for use-cases like opening chat window upon leaving certain feedback.
+These events can be used on the client-side for use-cases like opening a chat window upon leaving certain feedback.
 
 ## Example
 
