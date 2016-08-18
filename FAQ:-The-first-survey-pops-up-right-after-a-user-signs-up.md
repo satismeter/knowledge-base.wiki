@@ -1,15 +1,14 @@
-# FAQ: The first survey pops up right after user signs up
+#FAQ: The first survey pops up right after a user signs up
 
 The first survey is shown based on the setting of Settings/Targeting/ First survey after sign-up.
 
 ![Targeting](https://cloud.githubusercontent.com/assets/12846380/17769670/f83c1c28-6539-11e6-81bd-b8c0d07187ed.png)
 
-If the first survey shows right after your user signs up, you probably don't send us the user's sign-up date. 
-To do this, have a `createdAt` trait in the installation code of SatisMeter.
+If the first survey shows right after your user signs up, you probably didn’t send us the user's sign-up date. To do this, include a `createdAt` trait in the installation code of SatisMeter.
 
 ## Segment.com installation
 
-When installing SatisMeter via Segment, you need to pass the createdAt trait inside the `Identify` call like this:
+When installing SatisMeter via Segment, you need to pass the `createdAt` trait inside the Identify call like this:
 
 ````
 analytics.identify('007', {
@@ -23,7 +22,7 @@ For more info please have a look at [Segment documentation](https://segment.com/
 
 ## HTML snippet installation
 
-When installing SatisMeter via HTML snippet, you need to pass us the `createdAt` trait inside the code
+When installing SatisMeter via HTML snippet, you need to pass us the `createdAt` trait inside the code:
 
 ````
 <script>
@@ -41,4 +40,4 @@ satismeter({
 </script>
 ```` 
 
-Without the `createdAt` trait users will see the survey right after sign-up.
+Without the `createdAt` trait users will see the survey immediately after sign-up.
