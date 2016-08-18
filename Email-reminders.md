@@ -20,7 +20,7 @@ Here, you can change the wording of the email:
 
 ![Customize email](https://cloud.githubusercontent.com/assets/12846380/17774243/f870cb62-6552-11e6-8006-7a46c48042f7.png)
 
-Below that you can preview, how the email survey will look like:
+Below that you can preview what the email survey will look like:
 ![Preview](https://cloud.githubusercontent.com/assets/12846380/17774244/f871ba40-6552-11e6-85f6-134831f90ee8.png)
 
 
