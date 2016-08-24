@@ -22,6 +22,3 @@ Here, you can change the wording of the email:
 
 Below that you can preview what the email survey will look like:
 ![Preview](https://cloud.githubusercontent.com/assets/12846380/17774244/f871ba40-6552-11e6-85f6-134831f90ee8.png)
-
-
-If you want to use custom email template, please contact [our Support](mailto:support@satismeter.com).
