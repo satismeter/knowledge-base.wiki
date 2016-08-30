@@ -45,3 +45,7 @@ analytics.identify('007', {
 |Spanish|es|
 |Swedish|sv|
 |Turkish|tr|
+
+# Language auto-detection
+
+Alternatively, we can auto-detect language based on browser settings. Please get in touch with us at support@satismeter.com for setting up automatic language detection.
