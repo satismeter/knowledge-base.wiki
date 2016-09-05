@@ -9,9 +9,9 @@ These events can be used on the client-side for use-cases like opening a chat wi
 
 ```js
 satismeter({
-  token: "XXXXXXXXXX",
+  writeKey: "9n2NjDCWhv4WtYE5",
   userId: "1234",
- traits: {
+  traits: {
     createdAt: "2016-08-05T09:46:37.244Z",
 ...
   },
