@@ -9,8 +9,9 @@ This can be done using the following snippet:
 
 ```js
 satismeter({
-  token: ".....",
-  user: { ..... },
+  writeKey: ".....",
+  userId: ".....",
+  traits: {.....},
   skin: 'panel', // panel skin shows the survey in-place instead of as a pop-up
   method: 'Form',
   parent: document.getElementById('parent') // parent element controls in which place the survey is shown
