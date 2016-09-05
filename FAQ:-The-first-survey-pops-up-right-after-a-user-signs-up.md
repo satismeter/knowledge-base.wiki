@@ -29,12 +29,12 @@ When installing SatisMeter via HTML snippet, you need to pass us the `createdAt`
 (function() { window.satismeter = window.satismeter || function() {(window.satismeter.q = window.satismeter.q || []).push(arguments);};window.satismeter.l = 1 * new Date();var script = document.createElement("script");var parent = document.getElementsByTagName("script")[0].parentNode;script.async = 1;script.src = "https://app.satismeter.com/satismeter.js";parent.appendChild(script);})();
 
 satismeter({
-  token: "XXXXX",
-  user: {
-    id: "1234",
-    name: "John Doe", 
+  writeKey: "XXXXXXX",
+  userId: "1234",
+  traits: {
+    name: "John Doe",
     email: "john@doe.com",
-    createdAt: "2016-07-18T09:39:12.508Z" 
+    createdAt: "2016-08-05T09:46:37.244Z"
   }
 });
 </script>
