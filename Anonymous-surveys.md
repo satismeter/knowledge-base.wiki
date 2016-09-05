@@ -15,7 +15,7 @@ The HTML code will look like this:
 
 
 satismeter({
-  token: "XXXXX"
+  writeKey: "XXXXX"
 });
 </script>
 ```
@@ -29,5 +29,4 @@ Segment automatically assigns an anonymous ID to users, so you can leave the use
 analytics.identify();  
 
 ```
-
 
