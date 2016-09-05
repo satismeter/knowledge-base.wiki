@@ -3,10 +3,9 @@ If you'd like to show survey in different language for each user, you can overri
 
 ```javascript
 satismeter({
-  token: "XXXXX",
-  user: {
-    // ...
-  },
+  writeKey: "XXXXXX",
+  userId: ".....",
+  traits: {.....},
   language: 'de'
 });
 ```
