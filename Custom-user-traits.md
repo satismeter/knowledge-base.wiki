@@ -1,4 +1,4 @@
-You can send user traits to our API and see it next to each response on our dashboard.
+You can send user traits to our API, see it next to each response on our dashboard and filter based on the values.
 
 Here is a sample of code snippet that sends custom user traits:
 
