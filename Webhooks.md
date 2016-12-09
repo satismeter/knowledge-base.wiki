@@ -31,8 +31,7 @@ Here is an example of the data we are sending to the web hook.
       "userId": "1234"
     },
     "category": "promoter",
-    "id": "00000000000000"
-    },
+    "id": "00000000000000",
     "traits":{}
   }
 }
