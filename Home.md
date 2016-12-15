@@ -1,1 +1,1 @@
-The knowledge base has been migrated to [https://help.satismeter.com].
+The knowledge base has been migrated to https://help.satismeter.com.
