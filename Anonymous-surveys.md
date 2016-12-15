@@ -1,1 +1,1 @@
-See [https://help.satismeter.com/customizing/anonymous-surveys].
+See https://help.satismeter.com/customizing/anonymous-surveys.
